@@ -1,5 +1,7 @@
 # Test cases for CRUD
 
+Test cases written according to current state of system. By this I mean pagination. In ideal world there must be no pagination and no search-steps in test cases and state of a system must be prepared by preconditions in test framework. Thanks for understanding.
+
 ----
 
 ## 1) Create computer 
@@ -9,33 +11,46 @@
 3. Fill "Computer name", "Introduced date", "Discontinued date", "Company" and submit form. 
 
 ### expected results
-
-After redirecting to base page, must appear allert with text "Done! Computer %comp_name% has been created". Where %comp_name% is Computer name from step-3
+After redirecting to base page, must appear alert with text "Done! Computer %comp_name% has been created". Where %comp_name% is Computer name from step-3
 
 ----
 
 ## 2) Read computer
 ### pre-condition
-Computer must exist/created in system with all fields filled(e.g. "Computer name", "Introduced date", "Discontinued date", "Company")
+Computer must be created in system with all fields filled(e.g. "Computer name", "Introduced date", "Discontinued date", "Company")
 ### steps
-1. 
+1. open base page of application (e.g. http://computer-database.herokuapp.com/computers)
+2. Search computer by name.
+3. Open founded computer.
 
 ### expected results
+Redirected to computer form.
+All fields("Computer name", "Introduced date", "Discontinued date", "Company") in computer form filled with data that was used in precondition.
 
 ----
 
 ## Update computer
 ### pre-condition
-Computer must exist in system
+Computer must be created in system
 ### steps
+1. open base page of application (e.g. http://computer-database.herokuapp.com/computers)
+2. Search computer by name.
+3. Open searched computer.
+4. Change all fields on computer form and submit changes
 
 ### expected results
+After redirecting to base page, must appear alert with text "Done! Computer %comp_name% has been updated". Where %comp_name% is Computer name from step-4
 
 ----
 
 ## Delete computer
 ### pre-condition
-Computer must exist in system
+Computer must be created in system
 ### steps
+1. open base page of application (e.g. http://computer-database.herokuapp.com/computers)
+2. Search computer by name.
+3. Open searched computer.
+4. Click button Delete computer
 
 ### expected results
+After redirecting to base page, must appear alert with text "Done! Computer has been deleted".
