@@ -29,7 +29,7 @@ All fields("Computer name", "Introduced date", "Discontinued date", "Company") i
 
 ----
 
-## Update computer
+## 3) Update computer
 ### pre-condition
 Computer must be created in system
 ### steps
@@ -43,7 +43,7 @@ After redirecting to base page, must appear alert with text "Done! Computer %com
 
 ----
 
-## Delete computer
+## 4) Delete computer
 ### pre-condition
 Computer must be created in system
 ### steps
