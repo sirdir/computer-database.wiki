@@ -6,6 +6,8 @@ Application has issue with pagination in search results, sorting issue in all co
 
 ----
 
-CRUD TC
-DATE TC
-NAME TC
+[CRUD TC](https://github.com/sirdir/computer-database/wiki/CRUD-TC)
+
+[Date TC](https://github.com/sirdir/computer-database/wiki/Date-TC)
+
+[Computer name TC](https://github.com/sirdir/computer-database/wiki/Name-TC)
