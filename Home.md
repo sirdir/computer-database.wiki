@@ -8,6 +8,6 @@ You can find all test suites by links bellow
  
 [CRUD TC](https://github.com/sirdir/computer-database/wiki/CRUD-TC)
 
-[Date edge TC](https://github.com/sirdir/computer-database/wiki/Date-TC)
+[Date edge TC](https://github.com/sirdir/computer-database/wiki/Date-edge-TC)
 
 [Computer name edge TC](https://github.com/sirdir/computer-database/wiki/Computer-name-edge-TC)
