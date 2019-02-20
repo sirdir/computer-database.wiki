@@ -2,6 +2,8 @@ Test cases written according to current state of system. By this I mean bunch of
 
 Application has issue with pagination in search results, sorting issue in all columns. Assuming that my goal only in "Create a series of manual test cases that cover the CRUD operation plus the edge cases." I will ignore this issues. 
 
+But still couple of issues exist and after executing manual/automation test cases in report you will find fails.
+
 ----
 
 You can find all test suites by links bellow 
