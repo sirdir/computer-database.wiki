@@ -10,4 +10,4 @@ You can find all test suites by links bellow
 
 [Date edge TC](https://github.com/sirdir/computer-database/wiki/Date-TC)
 
-[Computer name edge TC](https://github.com/sirdir/computer-database/wiki/Name-TC)
+[Computer name edge TC](https://github.com/sirdir/computer-database/wiki/Computer-name-edge-TC)
