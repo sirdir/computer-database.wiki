@@ -14,7 +14,7 @@
 
 
 ### steps
-1. open base page of application (e.g. http://computer-database.herokuapp.com/computers)
+1. open form of creating new computer base page of application (e.g. http://computer-database.herokuapp.com/computers/new)
 2. Fill "Computer name" with any valid name, fill "Introduced date" and "Discontinued date" with provided test date and submit form. 
 3. Search computer by name.
 
