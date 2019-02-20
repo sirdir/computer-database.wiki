@@ -2,15 +2,15 @@
 ## 1) Create computer with valid date
 ### test data
 * introduced and discontinued have same date
-* "2018-01-01", "2019-01-01"          - minimum day in month
-* "2018-10-10", ""                    - only introduced date
-* "2018-02-28", "2019-02-28"          - maximum day in 28-day month
-* "2020-02-29", "2024-02-29"          - maximum day in 29-day month
-* "2018-03-30", "2019-03-30"          - maximum day in 30-day month
-* "2019-01-31", "2019-01-31"          - maximum day in 31-day month
-* "2020-02-29", "2024-02-29"          - maximum month in year in 31-day month
-* "0-01-01", "0-01-01"                - minimum date in era
-* "99999999-12-31", "99999999-12-31"  - maximum date in era
+* only introduced date ("2018-10-10")
+* minimum day in month ("2018-01-01", "2019-01-01")
+* maximum day in 28-day month ("2018-02-28", "2019-02-28")
+* maximum day in 29-day month ("2020-02-29", "2024-02-29")
+* maximum day in 30-day month ("2018-03-30", "2019-03-30")
+* maximum day in 31-day month ("2019-01-31", "2019-01-31")
+* maximum month in year in 31-day month ("2020-02-29", "2024-02-29")
+* minimum date in era ("0-01-01", "0-01-01")
+* maximum date in era ("99999999-12-31", "99999999-12-31")
 
 
 ### steps
