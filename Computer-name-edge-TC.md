@@ -1,17 +1,8 @@
 
-## 1) Create computer with valid date
+## 1) Create computer with single character name
 ### test data
-* introduced and discontinued have same date
-* only introduced date ("2018-10-10")
-* minimum day in month ("2018-01-01", "2019-01-01")
-* highest boundary in 28-day month ("2018-02-28", "2019-02-28")
-* highest boundary in 29-day month ("2020-02-29", "2024-02-29")
-* highest boundary in 30-day month ("2018-03-30", "2019-03-30")
-* highest boundary in 31-day month ("2019-01-31", "2019-01-31")
-* highest month boundary ("2018-12-01", "2019-12-01")
-* lowest boundary date in era ("0-01-01", "0-01-01")
-* highest boundary date in era ("99999999-12-31", "99999999-12-31")
-
+* single number
+* single specific character
 
 ### steps
 1. open base page of application (e.g. http://computer-database.herokuapp.com/computers)
